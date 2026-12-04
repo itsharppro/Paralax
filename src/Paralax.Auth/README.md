@@ -246,6 +246,7 @@ Repository:
 **[IT#Pro Software Development](https://itsharppro.com)** team.
 
 🌐 [https://itsharppro.com](https://itsharppro.com)
+GitHub: [itsharppro](https://github.com/itsharppro) · [DevITSharpPRO](https://github.com/DevITSharpPRO)
 
 **Andrii Voznesenskyi**, author and lead developer
 GitHub: [@SaintAngeLs](https://github.com/SaintAngeLs)

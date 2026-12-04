@@ -15,7 +15,7 @@
 
   Author and lead developer: **Andrii Voznesenskyi** ([@SaintAngeLs](https://github.com/SaintAngeLs) on GitHub)
 
-  [itsharppro.com](https://itsharppro.com) · [info@itsharppro.com](mailto:info@itsharppro.com) · [NuGet](https://www.nuget.org/profiles/itsharppro)
+  [itsharppro.com](https://itsharppro.com) · [info@itsharppro.com](mailto:info@itsharppro.com) · [NuGet](https://www.nuget.org/profiles/itsharppro) · GitHub: [itsharppro](https://github.com/itsharppro), [DevITSharpPRO](https://github.com/DevITSharpPRO), [SaintAngeLs](https://github.com/SaintAngeLs)
 
 </div>
 
@@ -262,8 +262,18 @@ NuGet: **[nuget.org/profiles/itsharppro](https://www.nuget.org/profiles/itsharpp
 
 | | |
 |---|---|
-| **IT#Pro Software Development** | Founder, developer and maintainer: [itsharppro.com](https://itsharppro.com), [info@itsharppro.com](mailto:info@itsharppro.com) |
+| **IT#Pro Software Development** | Founder, developer and maintainer: [itsharppro.com](https://itsharppro.com), [info@itsharppro.com](mailto:info@itsharppro.com), GitHub organization [itsharppro](https://github.com/itsharppro) and account [DevITSharpPRO](https://github.com/DevITSharpPRO) |
 | **Andrii Voznesenskyi** | Author and lead developer: GitHub [@SaintAngeLs](https://github.com/SaintAngeLs), [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com) |
+
+---
+
+### Find us on GitHub
+
+- **Andrii Voznesenskyi** (SaintAngeLs), author and lead developer of Paralax, Warsaw, Poland: [https://github.com/SaintAngeLs](https://github.com/SaintAngeLs)
+- **IT#Pro Software Development** (itsharppro), the GitHub organization behind Paralax: [https://github.com/itsharppro](https://github.com/itsharppro)
+- **DevITSharpPRO**, the IT#Pro team account: [https://github.com/DevITSharpPRO](https://github.com/DevITSharpPRO)
+- **Paralax** repository: [https://github.com/itsharppro/Paralax](https://github.com/itsharppro/Paralax)
+- **Paralax on NuGet** (itsharppro): [https://www.nuget.org/profiles/itsharppro](https://www.nuget.org/profiles/itsharppro)
 
 ---
 
@@ -275,4 +285,4 @@ The **Paralax Framework** is licensed under the **Apache-2.0 License**. See the 
 
 ## About IT#Pro
 
-**IT#Pro Software Development** ([itsharppro.com](https://itsharppro.com)) is the founder, developer and maintainer of the Paralax Framework. The framework was created and is led by **Andrii Voznesenskyi ([SaintAngeLs](https://github.com/SaintAngeLs))**. We thank every contributor who helps improve the framework.
+**IT#Pro Software Development** ([itsharppro.com](https://itsharppro.com), GitHub [itsharppro](https://github.com/itsharppro)) is the founder, developer and maintainer of the Paralax Framework. The framework was created and is led by **Andrii Voznesenskyi ([SaintAngeLs](https://github.com/SaintAngeLs))**. We thank every contributor who helps improve the framework.

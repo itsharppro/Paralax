@@ -80,6 +80,7 @@ Please send all inquiries and requests to **[info@itsharppro.com](mailto:info@it
 
 - All Paralax packages on NuGet: [nuget.org/profiles/itsharppro](https://www.nuget.org/profiles/itsharppro)
 - Issues: [github.com/itsharppro/Paralax/issues](https://github.com/itsharppro/Paralax/issues)
+- GitHub: [itsharppro](https://github.com/itsharppro) (IT#Pro), [DevITSharpPRO](https://github.com/DevITSharpPRO), [SaintAngeLs](https://github.com/SaintAngeLs) (Andrii Voznesenskyi)
 
 ## License
 

@@ -2,6 +2,8 @@
 
 Thank you for helping improve the **Paralax Framework**. Paralax was founded and is developed and maintained by the **[IT#Pro Software Development](https://itsharppro.com)** team, led by its author **Andrii Voznesenskyi ([SaintAngeLs](https://github.com/SaintAngeLs))**. Contributions from the community are welcome.
 
+On GitHub: [itsharppro](https://github.com/itsharppro) and [DevITSharpPRO](https://github.com/DevITSharpPRO) (IT#Pro), [SaintAngeLs](https://github.com/SaintAngeLs) (Andrii Voznesenskyi).
+
 ## Before you start
 
 - **Bugs and feature requests:** open an issue on [GitHub Issues](https://github.com/itsharppro/Paralax/issues) first, so the change can be discussed.
