@@ -6,8 +6,14 @@
 
   [![.NET 9.0](https://img.shields.io/badge/.NET-9.0-blueviolet?logo=dotnet)](https://dotnet.microsoft.com/download/dotnet/9.0)
   [![Build Status](https://github.com/itsharppro/Paralax/actions/workflows/build-test-pack.yml/badge.svg)](https://github.com/itsharppro/Paralax/actions)
-  [![NuGet Version](https://img.shields.io/nuget/v/Paralax.svg?style=flat)](https://www.nuget.org/packages/Paralax.Framework/)
+  [![NuGet Version](https://img.shields.io/nuget/v/Paralax.svg?style=flat&logo=nuget)](https://www.nuget.org/packages/Paralax/)
+  [![NuGet Downloads](https://img.shields.io/nuget/dt/Paralax.svg?style=flat)](https://www.nuget.org/profiles/itsharppro)
   [![Coverage Status](https://codecov.io/gh/itsharppro/Paralax/graph/badge.svg?token=VKEPZNVTOF)](https://codecov.io/gh/itsharppro/Paralax)
+  [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
+  **Founded, developed and maintained by the [IT#Pro Software Development](https://itsharppro.com) team.**
+
+  [itsharppro.com](https://itsharppro.com) · [info@itsharppro.com](mailto:info@itsharppro.com) · [NuGet](https://www.nuget.org/profiles/itsharppro)
 
 </div>
 
@@ -15,42 +21,87 @@
 
 ## Overview
 
-The **Paralax Framework** is a modern, powerful, and modular open-source .NET framework optimized for building microservice architectures. It provides essential components, including encryption, CQRS, logging, messaging, persistence, cloud integration, and HTTP services. Paralax is optimized for .NET 9.0 and integrates seamlessly into cloud-native environments, making it ideal for scalable and resilient distributed systems.
+The **Paralax Framework** is a modern, modular, open-source .NET framework for building microservice architectures. It provides the building blocks a service needs: a common application builder, CQRS, messaging, HTTP and Web API, authentication, security, persistence, service discovery, observability and API documentation. Paralax targets .NET 9.0 and fits cloud-native environments (Docker, Kubernetes) well.
 
-Whether you’re building microservices from scratch or extending existing services, Paralax offers a comprehensive toolkit that is both flexible and easy to integrate.
+Each part is a separate NuGet package, so a service takes only what it uses.
+
+Paralax was founded and is developed and maintained by the **IT#Pro Software Development** team ([itsharppro.com](https://itsharppro.com)).
+
+---
+
+## Table of Contents
+
+- [Key Features](#key-features)
+- [NuGet Packages](#nuget-packages)
+- [Getting Started](#getting-started)
+- [Usage](#usage)
+- [Components](#components)
+- [Contributing](#contributing)
+- [Support and Contact](#support-and-contact)
+- [License](#license)
+- [About IT#Pro](#about-itpro)
 
 ---
 
 ## Key Features
 
-- **Modular and Extensible**: Tailor your microservices by using only the components you need.
-- **Security-First**: Offers encryption, hashing, signing, and secrets management out of the box.
-- **Advanced CQRS and Event Sourcing**: Full support for the Command-Query Responsibility Segregation (CQRS) pattern and event sourcing for scalable applications.
-- **Message Brokering**: Seamless integration with RabbitMQ, Kafka, and other message brokers.
-- **HTTP & Web API**: Robust HTTP client, server support, and API gateway integration.
-- **Serialization**: Built-in support for both JSON and binary serialization, crucial for optimized data transfer between microservices.
-- **Cloud-Native**: Optimized for Kubernetes, Docker, and other cloud platforms.
-- **Observability**: Built-in support for logging, metrics, and distributed tracing using OpenTelemetry and Jaeger.
-- **Persistence**: Ready-to-use integrations with MongoDB, Redis, and Consul for robust data storage solutions.
-- **API Documentation**: Integration with Swagger and ReDoc to generate comprehensive API documentation.
+- **Modular**: one package per concern, all wired through one `IParalaxBuilder`.
+- **Security**: encryption, hashing, signing, JWT and certificate authentication, HashiCorp Vault secrets.
+- **CQRS and event sourcing**: commands, queries, events, in-memory dispatchers, handler logging and event sourcing.
+- **Messaging**: message broker abstractions, RabbitMQ integration, CQRS over the broker, and the Outbox pattern (with a MongoDB store).
+- **HTTP, Web API and gRPC**: HTTP client, minimal Web API endpoints, CQRS endpoints, gRPC with Protobuf.
+- **Observability**: structured logging, OpenTelemetry, Jaeger tracing, Prometheus and App Metrics, health checks.
+- **Persistence**: MongoDB, PostgreSQL and Redis.
+- **Service discovery and load balancing**: Consul and Fabio.
+- **API documentation**: Swagger and Scalar.
 
 ---
 
-## Table of Contents
-- [Getting Started](#getting-started)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Components](#components)
-  - [Paralax.Auth](#paralaxauth)
-  - [Paralax.CQRS](#paralaxcqrs)
-  - [Paralax.MessageBrokers](#paralaxmessagebrokers)
-  - [Paralax.HTTP](#paralaxhttp)
-  - [Paralax.WebAPI](#paralaxwebapi)
-  - [Paralax.Logging](#paralaxlogging)
-  - [Paralax.Tracing](#paralaxtracing)
-- [Contributing](#contributing)
-- [License](#license)
-- [Credits](#credits)
+## NuGet Packages
+
+All Paralax packages are published on **NuGet.org** by the `itsharppro` account:
+**[nuget.org/profiles/itsharppro](https://www.nuget.org/profiles/itsharppro)**
+
+| Area | Package | Description |
+|---|---|---|
+| Core | [Paralax](https://www.nuget.org/packages/Paralax/) | Core builder (`AddParalax`), application options and startup initializers |
+| Core | [Paralax.ServiceDefaults](https://www.nuget.org/packages/Paralax.ServiceDefaults/) | OpenTelemetry, discovery and health checks defaults |
+| Auth | [Paralax.Auth](https://www.nuget.org/packages/Paralax.Auth/) | JWT authentication, token issuing, validation and revocation |
+| Auth | [Paralax.Auth.Distributed](https://www.nuget.org/packages/Paralax.Auth.Distributed/) | Distributed access token validation |
+| Security | [Paralax.Security](https://www.nuget.org/packages/Paralax.Security/) | Encryption, hashing and signing |
+| Security | [Paralax.Secrets.Vault](https://www.nuget.org/packages/Paralax.Secrets.Vault/) | HashiCorp Vault secrets |
+| CQRS | [Paralax.CQRS.Commands](https://www.nuget.org/packages/Paralax.CQRS.Commands/) | Commands, handlers and dispatcher |
+| CQRS | [Paralax.CQRS.Queries](https://www.nuget.org/packages/Paralax.CQRS.Queries/) | Queries, handlers and dispatcher |
+| CQRS | [Paralax.CQRS.Events](https://www.nuget.org/packages/Paralax.CQRS.Events/) | Events, handlers and dispatcher |
+| CQRS | [Paralax.CQRS.EventSourcing](https://www.nuget.org/packages/Paralax.CQRS.EventSourcing/) | Event sourcing |
+| CQRS | [Paralax.CQRS.Logging](https://www.nuget.org/packages/Paralax.CQRS.Logging/) | Logging for command and event handlers |
+| CQRS | [Paralax.CQRS.WebApi](https://www.nuget.org/packages/Paralax.CQRS.WebApi/) | CQRS dispatcher endpoints for Web APIs |
+| Messaging | [Paralax.MessageBrokers](https://www.nuget.org/packages/Paralax.MessageBrokers/) | Message broker abstractions |
+| Messaging | [Paralax.MessageBrokers.RabbitMQ](https://www.nuget.org/packages/Paralax.MessageBrokers.RabbitMQ/) | RabbitMQ integration |
+| Messaging | [Paralax.MessageBrokers.CQRS](https://www.nuget.org/packages/Paralax.MessageBrokers.CQRS/) | CQRS over the message broker |
+| Messaging | [Paralax.MessageBrokers.Outbox](https://www.nuget.org/packages/Paralax.MessageBrokers.Outbox/) | Outbox pattern |
+| Messaging | [Paralax.MessageBrokers.Outbox.Mongo](https://www.nuget.org/packages/Paralax.MessageBrokers.Outbox.Mongo/) | MongoDB store for the Outbox |
+| HTTP / API | [Paralax.HTTP](https://www.nuget.org/packages/Paralax.HTTP/) | HTTP client |
+| HTTP / API | [Paralax.WebApi](https://www.nuget.org/packages/Paralax.WebApi/) | Web API endpoints and error handling |
+| HTTP / API | [Paralax.WebApi.Security](https://www.nuget.org/packages/Paralax.WebApi.Security/) | Certificate authentication for Web APIs |
+| HTTP / API | [Paralax.WebApi.Swagger](https://www.nuget.org/packages/Paralax.WebApi.Swagger/) | Swagger for Paralax Web APIs |
+| HTTP / API | [Paralax.WebApi.Scalar](https://www.nuget.org/packages/Paralax.WebApi.Scalar/) | Scalar for Paralax Web APIs |
+| HTTP / API | [Paralax.Docs.Swagger](https://www.nuget.org/packages/Paralax.Docs.Swagger/) | Swagger API documentation |
+| HTTP / API | [Paralax.gRPC](https://www.nuget.org/packages/Paralax.gRPC/) | gRPC services and clients |
+| HTTP / API | [Paralax.gRPC.Protobuf](https://www.nuget.org/packages/Paralax.gRPC.Protobuf/) | Protobuf support for gRPC |
+| Observability | [Paralax.Logging](https://www.nuget.org/packages/Paralax.Logging/) | Structured logging and correlation context |
+| Observability | [Paralax.Tracing.Jaeger](https://www.nuget.org/packages/Paralax.Tracing.Jaeger/) | Jaeger distributed tracing |
+| Observability | [Paralax.Tracing.Jaeger.RabbitMQ](https://www.nuget.org/packages/Paralax.Tracing.Jaeger.RabbitMQ/) | Jaeger tracing for RabbitMQ messages |
+| Observability | [Paralax.Metrics.Prometheus](https://www.nuget.org/packages/Paralax.Metrics.Prometheus/) | Prometheus metrics |
+| Observability | [Paralax.Metrics.AppMetrics](https://www.nuget.org/packages/Paralax.Metrics.AppMetrics/) | App Metrics |
+| Observability | [Paralax.Diagnostics.HealthChecks](https://www.nuget.org/packages/Paralax.Diagnostics.HealthChecks/) | Health checks |
+| Persistence | [Paralax.Persistence.MongoDB](https://www.nuget.org/packages/Paralax.Persistence.MongoDB/) | MongoDB |
+| Persistence | [Paralax.Persistence.Postgres](https://www.nuget.org/packages/Paralax.Persistence.Postgres/) | PostgreSQL |
+| Persistence | [Paralax.Persistence.Redis](https://www.nuget.org/packages/Paralax.Persistence.Redis/) | Redis |
+| Discovery | [Paralax.Discovery.Consul](https://www.nuget.org/packages/Paralax.Discovery.Consul/) | Consul service discovery |
+| Discovery | [Paralax.LoadBalancing.Fabio](https://www.nuget.org/packages/Paralax.LoadBalancing.Fabio/) | Fabio load balancing |
+
+`Paralax.Docs.Scalar` and `Paralax.OpenTelemetry` are in this repository but are not yet published on NuGet.
 
 ---
 
@@ -58,120 +109,158 @@ Whether you’re building microservices from scratch or extending existing servi
 
 ### Prerequisites
 
-- .NET 9.0 SDK or higher: [Download .NET 9.0](https://dotnet.microsoft.com/download/dotnet/9.0)
-- A container platform like Docker or Kubernetes (for cloud-native applications).
-  
+- .NET 9.0 SDK or later: [download .NET 9.0](https://dotnet.microsoft.com/download/dotnet/9.0)
+- Docker or Kubernetes for the infrastructure you use (RabbitMQ, MongoDB, PostgreSQL, Redis, Consul, Jaeger…)
+
 ### Installation
 
-You can install the framework and its core components via NuGet:
+Install the core package and the parts you need from NuGet:
 
 ```bash
 dotnet add package Paralax
-dotnet add package Paralax.Auth
-dotnet add package Paralax.CQRS
+dotnet add package Paralax.WebApi
+dotnet add package Paralax.CQRS.Commands
+dotnet add package Paralax.CQRS.Queries
+dotnet add package Paralax.CQRS.Events
 dotnet add package Paralax.Logging
-dotnet add package Paralax.MessageBrokers
 ```
 
-For specialized functionality HTTP, Web API, and message brokers:
+Then, for example, messaging, authentication and tracing:
 
 ```bash
-dotnet add package Paralax.HTTP
-dotnet add package Paralax.WebAPI
 dotnet add package Paralax.MessageBrokers.RabbitMQ
+dotnet add package Paralax.Auth
 dotnet add package Paralax.Tracing.Jaeger
+```
+
+Or with a `PackageReference` (use the latest version shown on NuGet):
+
+```xml
+<PackageReference Include="Paralax" Version="1.0.*" />
 ```
 
 ---
 
 ## Usage
 
-Once installed, you can start configuring Paralax in your microservices project. Below is an example of configuring logging, tracing, and CQRS with RabbitMQ for message brokering.
+Every component plugs into the builder returned by `AddParalax()`. Each `Add…` call reads its options from `appsettings.json` (section names are in each package's options class).
 
 ```csharp
-public static void Main(string[] args)
-{
-    var builder = WebApplication.CreateBuilder(args);
+var builder = WebApplication.CreateBuilder(args);
 
-    // Add Paralax components
-    builder.Services.AddParalaxLogging();
-    builder.Services.AddParalaxTracing();
-    builder.Services.AddParalaxCQRS();
-    builder.Services.AddParalaxMessageBrokerRabbitMQ();
+builder.Host.UseLogging();                       // Paralax.Logging
 
-    var app = builder.Build();
+builder.Services
+    .AddParalax(configuration: builder.Configuration)
+    .AddWebApi()                                 // Paralax.WebApi
+    .AddCommandHandlers()                        // Paralax.CQRS.Commands
+    .AddInMemoryCommandDispatcher()
+    .AddQueryHandlers()                          // Paralax.CQRS.Queries
+    .AddInMemoryQueryDispatcher()
+    .AddEventHandlers()                          // Paralax.CQRS.Events
+    .AddInMemoryEventDispatcher()
+    .AddJwt()                                    // Paralax.Auth
+    .AddRabbitMq()                               // Paralax.MessageBrokers.RabbitMQ
+    .AddJaeger()                                 // Paralax.Tracing.Jaeger
+    .Build();
 
-    // Middleware setup
-    app.UseParalax();
+var app = builder.Build();
 
-    app.Run();
-}
+app.UseParalax()
+   .UseErrorHandler()
+   .UseJaeger();
+
+app.UseRabbitMq();                               // returns IBusSubscriber: subscribe to messages here
+
+app.Run();
 ```
 
 ---
 
-
-
 ## Components
+
+### Paralax (core)
+
+`AddParalax()` creates the `IParalaxBuilder` that every other package extends, reads the `app` options (service name, version, banner) and runs startup initializers on `UseParalax()`.
 
 ### Paralax.Auth
 
-The **Paralax.Auth** module provides authentication and authorization mechanisms, including JWT-based authentication and OAuth2 integrations.
+JWT authentication (HMAC or X.509 certificate keys), token issuing and validation, and token revocation. See [src/Paralax.Auth/README.md](src/Paralax.Auth/README.md). `Paralax.Auth.Distributed` validates access tokens across services.
+
+### Paralax.Security
+
+Encryption, hashing and signing (`IEncryptor`, `IHasher`, `ISigner`). See [src/Paralax.Security/src/Paralax.Security/README.md](src/Paralax.Security/src/Paralax.Security/README.md). `Paralax.Secrets.Vault` loads configuration and secrets from HashiCorp Vault.
 
 ### Paralax.CQRS
 
-This module implements the **CQRS** (Command-Query Responsibility Segregation) pattern, allowing for scalable, event-driven microservices. It provides:
-- **Commands**: Handling write operations.
-- **Queries**: Handling read operations.
-- **Events**: Implementing event sourcing.
+Command-Query Responsibility Segregation in separate packages:
+
+- **Commands** (`Paralax.CQRS.Commands`): write operations and their handlers.
+- **Queries** (`Paralax.CQRS.Queries`): read operations and their handlers.
+- **Events** (`Paralax.CQRS.Events`): events and their handlers.
+- **Event sourcing** (`Paralax.CQRS.EventSourcing`), **handler logging** (`Paralax.CQRS.Logging`) and **Web API endpoints** for the dispatchers (`Paralax.CQRS.WebApi`).
 
 ### Paralax.MessageBrokers
 
-Supports popular messaging systems like **RabbitMQ** and **Kafka**. It enables asynchronous communication between microservices and ensures reliable delivery of messages.
-
-Example:
+Asynchronous communication between services: broker abstractions, **RabbitMQ** integration, CQRS commands and events over the broker, and the **Outbox** pattern for reliable delivery (with a MongoDB store).
 
 ```csharp
-services.AddParalaxMessageBrokerRabbitMQ(options =>
-{
-    options.HostName = "rabbitmq.example.com";
-});
+builder.Services
+    .AddParalax(configuration: builder.Configuration)
+    .AddRabbitMq()          // reads the "rabbitmq" section
+    .Build();
 ```
 
-### Paralax.HTTP
+### Paralax.HTTP, Paralax.WebApi and Paralax.gRPC
 
-Provides a robust HTTP client and server integration, supporting **binary serialization** of payloads for performance-critical services.
+An HTTP client for service-to-service calls (with Consul and Fabio clients in the discovery packages), lightweight Web API endpoints with error handling, certificate authentication for Web APIs, and gRPC services and clients with Protobuf.
 
-### Paralax.WebAPI
+### Paralax.Logging, Tracing and Metrics
 
-A framework built on top of **ASP.NET Core Web API**, optimized for building APIs with minimal overhead. It integrates binary serialization for efficient communication and supports **Swagger** for API documentation.
+Structured logging with correlation context, OpenTelemetry and **Jaeger** distributed tracing (also for RabbitMQ messages), **Prometheus** and App Metrics, and health checks.
 
-### Paralax.Logging
+### Paralax.Persistence
 
-Out-of-the-box logging integration with support for multiple sinks (e.g., Console, Elasticsearch, etc.). It uses best-in-class logging libraries to ensure visibility into your microservices.
+Ready-to-use **MongoDB**, **PostgreSQL** and **Redis** integrations.
 
-### Paralax.Tracing
+### Paralax.Discovery and LoadBalancing
 
-Integrated **distributed tracing** with **OpenTelemetry** and **Jaeger** for monitoring service calls and diagnosing bottlenecks in complex microservice architectures.
+Service registration and discovery with **Consul**, and load balancing with **Fabio**.
+
+### API documentation
+
+**Swagger** (`Paralax.Docs.Swagger`, `Paralax.WebApi.Swagger`) and **Scalar** (`Paralax.WebApi.Scalar`).
 
 ---
 
 ## Contributing
 
-We welcome contributions from the open-source community! To contribute, please refer to the [Contributing Guide](CONTRIBUTING.md) for more details on how to get started.
+Contributions are welcome. See the [Contributing Guide](CONTRIBUTING.md).
 
-### Reporting Issues
+Bugs and feature requests: [GitHub Issues](https://github.com/itsharppro/Paralax/issues).
 
-If you encounter bugs or issues while using Paralax, please report them through the [GitHub Issues](https://github.com/itsharppro/Paralax/issues) page.
+---
+
+## Support and Contact
+
+Paralax is developed and maintained by the **IT#Pro Software Development** team.
+
+Please send all inquiries and requests (support, consulting, partnerships, commercial use, security reports) to:
+
+- **[info@itsharppro.com](mailto:info@itsharppro.com)**
+- **[voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com)**
+
+Website: **[itsharppro.com](https://itsharppro.com)**
+NuGet: **[nuget.org/profiles/itsharppro](https://www.nuget.org/profiles/itsharppro)**
 
 ---
 
 ## License
 
-The **Paralax Framework** is licensed under the **Apache-2.0 License**. See the [LICENSE](LICENSE) file for details.
+The **Paralax Framework** is licensed under the **Apache-2.0 License**. See the [LICENSE](LICENSE) file.
 
 ---
 
-## Credits
+## About IT#Pro
 
-The **Paralax Framework** is maintained by **ITSharpPro**. We appreciate contributions from developers around the world who help improve the framework for the global development community.
+**IT#Pro Software Development** ([itsharppro.com](https://itsharppro.com)) is the founder, developer and maintainer of the Paralax Framework. We thank every contributor who helps improve the framework.

@@ -342,3 +342,4 @@ logs/
 *.key
 certificate.*
 privatekey.*
+.docs-update-backup/

@@ -2,6 +2,8 @@
 
 **Paralax.Auth** is a lightweight, extensible authentication module for the **Paralax microservices framework**, providing JWT-based authentication, token validation, and optional authentication bypass for development and internal scenarios.
 
+Part of the [Paralax Framework](https://github.com/itsharppro/Paralax), founded, developed and maintained by the **[IT#Pro Software Development](https://itsharppro.com)** team.
+
 It is designed for **modern .NET microservices**, with first-class support for **ASP.NET Core**, **JWT Bearer authentication**, and **scalable distributed architectures**.
 
 ---
@@ -20,6 +22,8 @@ It is designed for **modern .NET microservices**, with first-class support for *
 ---
 
 ## 📦 Installation
+
+Available on NuGet: [Paralax.Auth](https://www.nuget.org/packages/Paralax.Auth/).
 
 Install from NuGet:
 
@@ -238,11 +242,21 @@ Repository:
 
 ## 🏢 Authors & Maintainers
 
-**ITSharpPro**
+**Paralax.Auth** and the whole **Paralax Framework** were founded and are developed and maintained by the
+**[IT#Pro Software Development](https://itsharppro.com)** team.
+
 🌐 [https://itsharppro.com](https://itsharppro.com)
 
-**Andrii Voznesenskyi**
-GitHub: [https://github.com/SaintAngeLs](https://github.com/SaintAngeLs)
+---
+
+## 📬 Support & Contact
+
+Please send all inquiries and requests to:
+
+* ✉️ [info@itsharppro.com](mailto:info@itsharppro.com)
+* ✉️ [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com)
+
+📦 All Paralax packages on NuGet: [nuget.org/profiles/itsharppro](https://www.nuget.org/profiles/itsharppro)
 
 ---
 
