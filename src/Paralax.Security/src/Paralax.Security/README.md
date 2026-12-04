@@ -74,12 +74,13 @@ RSA, SHA-256 and PKCS#1 v1.5 padding.
 
 ## Support and Contact
 
-Paralax is developed and maintained by the **IT#Pro Software Development** team ([itsharppro.com](https://itsharppro.com)).
+Paralax is developed and maintained by the **IT#Pro Software Development** team ([itsharppro.com](https://itsharppro.com)), led by **Andrii Voznesenskyi ([SaintAngeLs](https://github.com/SaintAngeLs))**.
 
-Please send all inquiries and requests to **[info@itsharppro.com](mailto:info@itsharppro.com)** or **[voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com)**.
+Please send all inquiries and requests to **[info@itsharppro.com](mailto:info@itsharppro.com)** or **[voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com)** (Andrii Voznesenskyi).
 
 - All Paralax packages on NuGet: [nuget.org/profiles/itsharppro](https://www.nuget.org/profiles/itsharppro)
 - Issues: [github.com/itsharppro/Paralax/issues](https://github.com/itsharppro/Paralax/issues)
+- GitHub: [itsharppro](https://github.com/itsharppro) (IT#Pro), [DevITSharpPRO](https://github.com/DevITSharpPRO), [SaintAngeLs](https://github.com/SaintAngeLs) (Andrii Voznesenskyi)
 
 ## License
 
