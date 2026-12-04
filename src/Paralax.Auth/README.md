@@ -247,6 +247,9 @@ Repository:
 
 🌐 [https://itsharppro.com](https://itsharppro.com)
 
+**Andrii Voznesenskyi**, author and lead developer
+GitHub: [@SaintAngeLs](https://github.com/SaintAngeLs)
+
 ---
 
 ## 📬 Support & Contact
@@ -254,7 +257,7 @@ Repository:
 Please send all inquiries and requests to:
 
 * ✉️ [info@itsharppro.com](mailto:info@itsharppro.com)
-* ✉️ [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com)
+* ✉️ [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com) (Andrii Voznesenskyi)
 
 📦 All Paralax packages on NuGet: [nuget.org/profiles/itsharppro](https://www.nuget.org/profiles/itsharppro)
 
