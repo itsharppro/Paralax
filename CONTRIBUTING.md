@@ -1,11 +1,11 @@
 # Contributing to Paralax
 
-Thank you for helping improve the **Paralax Framework**. Paralax was founded and is developed and maintained by the **[IT#Pro Software Development](https://itsharppro.com)** team, and contributions from the community are welcome.
+Thank you for helping improve the **Paralax Framework**. Paralax was founded and is developed and maintained by the **[IT#Pro Software Development](https://itsharppro.com)** team, led by its author **Andrii Voznesenskyi ([SaintAngeLs](https://github.com/SaintAngeLs))**. Contributions from the community are welcome.
 
 ## Before you start
 
 - **Bugs and feature requests:** open an issue on [GitHub Issues](https://github.com/itsharppro/Paralax/issues) first, so the change can be discussed.
-- **Questions, larger changes or partnerships:** write to [info@itsharppro.com](mailto:info@itsharppro.com) or [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com).
+- **Questions, larger changes or partnerships:** write to [info@itsharppro.com](mailto:info@itsharppro.com) or [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com) (Andrii Voznesenskyi).
 - **Security issues:** please do not open a public issue. Send the details to [info@itsharppro.com](mailto:info@itsharppro.com).
 
 ## Repository layout
